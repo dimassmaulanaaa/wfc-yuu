@@ -49,3 +49,6 @@ docs/*
 # Prisma local SQLite database (migrations ARE tracked)
 /prisma/dev.db
 /prisma/dev.db-journal
+
+# Graphify knowledge graph output
+/graphify-out/
