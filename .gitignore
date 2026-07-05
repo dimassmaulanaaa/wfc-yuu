@@ -52,3 +52,6 @@ docs/*
 
 # Graphify knowledge graph output
 /graphify-out/
+
+# Claude Code local settings (personal/sensitive overrides)
+.claude/settings.local.json
